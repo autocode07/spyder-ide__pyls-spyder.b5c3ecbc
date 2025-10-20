@@ -160,10 +160,8 @@ def pyls_folding_range(
         workspace: Workspace,
         document: Document) -> List[Dict]:
     lines = document.lines
-    cell_stack = []
     cells = []
     for line_num, line in enumerate(lines):
-        cell_rule, cell_match = CELL_REGEX.match(line)
         if cell_match is not None:
             percentages = cell_match.group(1)
             current_line, current_level, _ = peek_symbol(cell_stack)
