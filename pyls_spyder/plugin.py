@@ -145,9 +145,6 @@ def pyls_document_symbols(config: Config,
             blocks.append(create_symbol(
                 block_name, document, line_num, line_num + 1, False))
 
-    for line, _, name in cell_stack:
-        cells.append(create_symbol(name, document, line, line_num + 1))
-
     spyder_symbols = cells + blocks
     spyder_symbols = sorted(
         spyder_symbols, key=lambda x: x['location']['range']['start']['line'])
