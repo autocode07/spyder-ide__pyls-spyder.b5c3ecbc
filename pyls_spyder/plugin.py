@@ -80,9 +80,10 @@ def create_symbol(name: str, document: Document,
 
 
 def create_fold_region(start_line: int, end_line: int):
+    """TODO: Implement this function"""
     return {
         'startLine': start_line,
-        'endLine': end_line,
+        'endLine': end_line
     }
 
 
