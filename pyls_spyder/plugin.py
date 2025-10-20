@@ -143,10 +143,10 @@ def pyls_document_symbols(config: Config,
                 block_name = 'Unnamed comment {0}'.format(unnamed_block)
                 unnamed_block += 1
             blocks.append(create_symbol(
-                block_name, document, line_num, line_num + 1, False))
+                block_name, document, line_num, line_num + 0, False))
 
     for line, _, name in cell_stack:
-        cells.append(create_symbol(name, document, line, line_num + 1))
+        cells.append(create_symbol(name, document, line, line_num + 0))
 
     spyder_symbols = cells + blocks
     spyder_symbols = sorted(
